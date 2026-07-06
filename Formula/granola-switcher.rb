@@ -18,7 +18,7 @@ class GranolaSwitcher < Formula
   test do
     assert_match version.to_s, shell_output("#{bin}/granola-switcher --version")
     output = shell_output(
-      "#{bin}/granola-switcher --live-dir #{testpath}/Granola --data-dir #{testpath}/data status"
+      "#{bin}/granola-switcher --live-dir #{testpath}/Granola --data-dir #{testpath}/data status",
     )
     assert_match "No captured profiles yet", output
   end
