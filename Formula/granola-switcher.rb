@@ -3,8 +3,8 @@ class GranolaSwitcher < Formula
 
   desc "Fast account/profile switcher for the Granola macOS app"
   homepage "https://github.com/yanda/granola-switcher"
-  url "https://github.com/yanda/granola-switcher/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "b445ccbd75aa4e3a4939c1146fada44c4621d50a6ebb1d8a2c325184ff1b2ecf"
+  url "https://github.com/yanda/granola-switcher/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "ee108e094ae23b4ec188e75e56c36f80f77d5d45451ff08c8bf8a37cb0abd58f"
   license "MIT"
   head "https://github.com/yanda/granola-switcher.git", branch: "main"
 
