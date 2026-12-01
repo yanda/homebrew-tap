@@ -8,6 +8,8 @@ class GranolaSwitcher < Formula
   license "MIT"
   head "https://github.com/yanda/granola-switcher.git", branch: "main"
 
+  deprecate! date: "2026-12-01", because: "Granola now supports multiple accounts natively"
+
   depends_on :macos
   depends_on "python@3.14"
 
