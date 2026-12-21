@@ -1,6 +1,6 @@
 cask "bento" do
-  version "0.5.0"
-  sha256 "cc9592027727055a6f56df38f72268131b7ad4eec0860f0b68f0fc7cd4c3a27c"
+  version "0.6.0"
+  sha256 "48e148d214d33b71241a6bd0b45df4ecd8438618cdbde12fb202a2aec6125e57"
 
   url "https://github.com/yanda/bento-releases/releases/download/v#{version}/Bento-#{version}.zip"
   name "Bento"
@@ -11,5 +11,5 @@ cask "bento" do
 
   app "Bento.app"
 
-  zap trash: "~/Library/Preferences/local.cleanbar.CleanBar.plist"
+  zap trash: "~/Library/Preferences/com.yanda.Bento.plist"
 end
